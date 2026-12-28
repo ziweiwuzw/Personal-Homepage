@@ -12,8 +12,8 @@ main:
 #  - title: "All about Me"
 #    url: /Me/
 
-  - title: "Contact"
-    url: /portfolio/
+#  - title: "Contact"
+#    url: /portfolio/
     
   - title: "Presentations"
     url: /talks/ 

@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "About Me"
+title: "Hey there! 👋"
 excerpt: "Ziwei (Zoe) Wu — PhD researcher exploring gut microbiomes, host evolution, and comparative genomics."
 author_profile: true
 redirect_from:
@@ -9,8 +9,6 @@ redirect_from:
 ---
 
 {% include base_path %}
-
-# Hey there! 👋
 
 I'm **Ziwei (Zoe) Wu**, a PhD researcher in **Microbiology and Immunology at the University of Melbourne**, based at the **[Peter Doherty Institute for Infection and Immunity](https://www.doherty.edu.au/)**.
 
