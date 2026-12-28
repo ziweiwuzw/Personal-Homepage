@@ -1,5 +1,5 @@
 ---
-title: "Undergraduate Comprehensive Experiments in Ecology in 2022 autumn semester"
+title: "Undergraduate Comprehensive Experiments in Ecology — Spring 2023"
 collection: teaching
 type: "Undergraduate course"
 permalink: /teaching/2022-autumn-teaching-3

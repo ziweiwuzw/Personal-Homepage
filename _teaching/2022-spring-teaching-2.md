@@ -1,5 +1,5 @@
 ---
-title: "Undergraduate Biochemical Experiments in 2022 spring semester"
+title: "Undergraduate Biochemical Experiments — October 2022–January 2023"
 collection: teaching
 type: "Undergraduate course"
 permalink: /teaching/2022-spring-teaching-1

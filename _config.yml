@@ -7,10 +7,10 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Ziwei(Zoe) Wu / Welcome To My Spaces"
+title                    : "Ziwei (Zoe) Wu"
 title_separator          : "-"
-name                     : &name "Your Name"
-description              : &description "personal description"
+name                     : &name "Ziwei (Zoe) Wu"
+description              : &description "PhD researcher at the University of Melbourne exploring gut microbiomes, host evolution, and comparative genomics."
 url                      : https://ziweiwuzw.github.io/Personal-Homepage # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "ziweiwuzw/Personal-Homepage"
@@ -80,15 +80,15 @@ analytics:
 
 # Site Author
 author:
-  name             : "Ziwei(Zoe) Wu | 吴梓微 "
+  name             : "Ziwei (Zoe) Wu | 吴梓微"
   avatar           : "Me.png"
   bio              : "We all become cosmic dust, eventually. 
   May my existence find meaning, sincerely. "
   location         : "Parkville, Melbourne, Australia"
   employer         :
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-  googlescholar    : #"http://yourfullgooglescholarurl.com"
-  email            : "ziweiw9@student.unimelb.edu.au"
+  googlescholar    : "https://scholar.google.com/citations?user=rlNcnk8AAAAJ&hl=en"
+  email            :
   researchgate     : "https://www.researchgate.net/profile/Ziwei-Wu-15"
   uri              :
   bitbucket        :
@@ -97,14 +97,14 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : #"academicpages"
+  github           : "ziweiwuzw"
   google_plus      :
   keybase          :
   instagram        :
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
   linkedin         : "ziwei-wu-immunology"
-  orcid            : # "https://orcid.org/0000-0002-3728-4065"
+  orcid            : "https://orcid.org/0000-0002-3728-4065"
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
@@ -255,7 +255,7 @@ sass:
 permalink: /:categories/:title/
 # paginate: 5 # amount of posts to show
 # paginate_path: /page:num/
-timezone: America/Los_Angeles # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: Australia/Melbourne
 
 
 # Plugins

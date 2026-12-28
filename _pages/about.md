@@ -1,25 +1,25 @@
 ---
 permalink: /
-title: "🌟 Greetings and Welcome to My Personal Haven! 🌟"
-excerpt: "About me"
+title: "About Me"
+excerpt: "Ziwei (Zoe) Wu — PhD researcher exploring gut microbiomes, host evolution, and comparative genomics."
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-# Hey there! 👋  
+{% include base_path %}
 
-I’m **Ziwei Wu**, a first-year PhD student at the **[Department of Microbiology and Immunology](https://www.doherty.edu.au/) and [Melbourne Integrative Genomics](https://sites.research.unimelb.edu.au/integrative-genomics/about), University of Melbourne**. Previously, I completed my master’s degree at the **[School of Ecology](https://eco.sysu.edu.cn/), Sun Yat-Sen University**, focusing on animal genome assembly and evolution, especially in crustaceans. Some of my projects explored how the gut microbiome contributes to dietary evolution in herbivorous crabs. I also investigated virus evolution and host-shifting events in metazoans.  
+# Hey there! 👋
 
-For my PhD, I’m passionate about understanding how gut microbiome traits might be shaped by or even influence **primate evolution**. My research explores traits primates may have gained or lost over time. For instance, previous studies suggest modern humans might have lost certain immune- or health-related gut microbiome traits due to evolutionary dietary shifts and the modern industrial diet.  
+I'm **Ziwei (Zoe) Wu**, a PhD researcher in **Microbiology and Immunology at the University of Melbourne**, based at the **[Peter Doherty Institute for Infection and Immunity](https://www.doherty.edu.au/)**.
 
-I’m currently conducting research under the guidance of **[Dr. Vanessa Rossetto Marcelino](https://www.hologenomics.org/)**, **[Prof. Sammy Bedoui](https://www.linkedin.com/in/sammy-bedoui-2a3992196/?originalSubdomain=au)**, and **[Dr. Yao-Ban Chan](https://sites.google.com/site/yaoban/home)** at Parkville.  
+I'm curious about how **diet, host evolution, and gut microbes** are connected. My PhD brings together comparative genomics, metagenomics, and phylogenetic approaches to explore these relationships across primates. One project focuses on the gut microbiome of the wild western tarsier, a primate with an entirely animal-based diet. Another investigates the evolution of immune-related genes and their relationships with diet and the gut microbiome. 🧬
 
-During my master’s journey, I was fortunate to be mentored by **Professor KaYan Ma** from the **[ABEL Lab](https://abel-sysu.github.io/en/)**. Their support and guidance helped shape my scientific curiosity.  
+I work with **[Vanessa Rossetto Marcelino](https://iata.csic.es/personal/vanessa-rossetto-marcelino/)**, **[Sammy Bedoui](https://www.linkedin.com/in/sammy-bedoui-2a3992196/)**, and **[Yao-ban Chan](https://sites.google.com/site/yaoban/home)**. From June to November 2026, I also spent six months as a visiting PhD researcher with Vanessa at **IATA-CSIC in Valencia, Spain**, exploring host–microbiome coevolution.
 
-I’m endlessly fascinated by **genome evolution**, **bioinformatics**, **phylogenetic analysis**, and even the magic of **machine learning** 🧬💻. Here's to science, discovery, and endless cups of coffee – let’s make some breakthroughs together! ☕🔍🚀  
+Before moving to Melbourne, I completed my master's degree in **Ecology at Sun Yat-sen University**, supervised by **Ka Yan Ma** in the **[ABEL Lab](https://abel-sysu.github.io/en/)**. My work there explored crustacean genomes, adaptation to life on land, and the evolution of viruses across animal hosts.
 
-[CV](https://ziweiwuzw.github.io/Personal-Homepage/files/CV-ZIWEI-New.pdf) / [Email](mailto:ziweiw1998@gmail.com) 
+Alongside research, I enjoy **teaching bioinformatics and mentoring students** as they develop their own research questions. Outside science, you'll usually find me reading, cooking, or looking for something delicious to try. Still curious, still learning, and always happy to share a good conversation over coffee. ☕📚
 
----
+[Publications]({{ base_path }}/publications/) · [CV]({{ base_path }}/cv/) · [Download CV]({{ base_path }}/files/CV-ZIWEI-New.pdf) · [ORCID](https://orcid.org/0000-0002-3728-4065)

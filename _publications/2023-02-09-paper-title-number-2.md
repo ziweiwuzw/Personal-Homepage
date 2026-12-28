@@ -1,10 +1,14 @@
 ---
-title: "Transcriptome Analysis of Multiple Tissues in the Shrimp _Penaeus vannamei_ Reveals the Typical Physiological Response to Three Pathogens"
-collection: publications
-permalink: /publication/2023-02-09-paper-title-number-2
-excerpt: 'This paper highlights the resistance mechanisms of shrimp in response to a diverse array of pathogens.'
-date: 2023-02-09
-venue: 'Journal of Marine Science and Engineering'
-citation: "Wu, Z., Chu, K. H., & Ma, K. Y. (2023). Transcriptome Analysis of Multiple Tissues in the Shrimp _Penaeus vannamei_ Reveals the Typical Physiological Response to Three Pathogens. Journal of Marine Science and Engineering, 11(2), 389."
+title: "Transcriptome analysis of multiple tissues in the shrimp *Penaeus vannamei* reveals the typical physiological response to three pathogens"
+collection: "publications"
+permalink: "/publication/2023-02-09-paper-title-number-2"
+publication_year: 2023
+status: "published"
+venue: "Journal of Marine Science and Engineering"
+authors: "<strong>Wu, Z.</strong>, Chu, K. H.<sup>*</sup>, &amp; Ma, K. Y.<sup>*</sup>"
+excerpt: "Transcriptomic analysis of the physiological responses of shrimp tissues to three pathogens."
+volume_pages: "11(2), 389"
+doi: "https://doi.org/10.3390/jmse11020389"
 ---
-This paper sheds light on the remarkable defense mechanisms of shrimp against a wide range of pathogens. For further insight, you can [Download paper here](https://ziweiwuzw.github.io/Personal-Homepage/files/paper2.pdf)
+
+Transcriptomic analysis of the physiological responses of shrimp tissues to three pathogens.

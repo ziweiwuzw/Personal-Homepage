@@ -1,11 +1,14 @@
 ---
-title: "No tillage outperforms conventional tillage under arid conditions and following fertilization"
-collection: publications
-permalink: /publication/2022-07-01-paper-title-number-1
-excerpt: 'This paper is course dissertation.'
-date: 2022-07-01
-venue: 'Soil Ecology Letters'
-citation: 'Veresoglou, S.D., Chen, J., Wu, Z. et al. (2023). No tillage outperforms conventional tillage under arid conditions and following fertilization. Soil Ecol. Lett. 5, 137–141 (2023).'
+title: "No-tillage outperforms conventional tillage under arid conditions and following fertilization"
+collection: "publications"
+permalink: "/publication/2022-07-01-paper-title-number-1"
+publication_year: 2023
+status: "published"
+venue: "Soil Ecology Letters"
+authors: "Veresoglou, S. D.<sup>*</sup>, Chen, J.<sup>+</sup>, …, <strong>Wu, Z.<sup>+</sup></strong>, et al."
+excerpt: "An investigation of how aridity and fertilization influence the performance of no-tillage relative to conventional tillage."
+volume_pages: "5, 137–141"
+doi: "https://doi.org/10.1007/s42832-022-0145-3"
 ---
-This paper is a course dissertation.
-Feel free to [Download paper here](https://ziweiwuzw.github.io/Personal-Homepage/files/paper1.pdf) 
+
+An investigation of how aridity and fertilization influence the performance of no-tillage relative to conventional tillage.

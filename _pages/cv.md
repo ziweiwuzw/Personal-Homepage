@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: ""
+title: "Curriculum Vitae"
 permalink: /cv/
 author_profile: true
 redirect_from:
@@ -9,106 +9,82 @@ redirect_from:
 
 {% include base_path %}
 
-EDUCATION
-======
-**The University of Melbourne (UoM)**
-* Doctor of Philosophy - Medicine, Dentistry and Health Sciences 
-* Major: 	Microbiology and Immunology
-* Sep. 2024 - Present
+[Download my full CV (PDF)]({{ base_path }}/files/CV-ZIWEI-New.pdf) · [ORCID](https://orcid.org/0000-0002-3728-4065)
 
-**Sun Yat-Sen University**
-* Aug. 2021 - Jun. 2024
-* Master in Science
-* Major: 	Ecology (honors program: Evolutionary Ecology)
-* Cumulative GPA:	3.5 (85.65/100)
-* Core Courses: 	Evolutionary Ecology, Seminar in Ecology and Evolution, Data Analysis in R
+## Education
 
-**Fujian Agriculture and Forestry University**
-* Sep. 2017 - Jun. 2021
-* Bachelor of Agriculture, summa cum laude
-* Majors: 			Plant Science and Technology
-* Cumulative GPA:		3.4/4
-* Relevant Courses:	Microbiology, Genetics (Bilingual 	Course), Molecular Genetics, Biological 	Data Analysis, Organic Chemistry B, 	Plant Physiology A, Biochemistry B, 	Probability Theory, Experimental 	Designs and Statistical Analyses, Plant  Cell Biology, Agroecology, Plant 	Biotechnology	
+**The University of Melbourne, Australia** · September 2024–present<br>
+PhD, Medicine, Dentistry and Health Sciences — Microbiology and Immunology.
 
-RESEARCH EXPERIENCE
-======
-*  1. **Multi-omics study on the lignocellulose degradation by holobionts in mangrove sesarmid crabs: a game-changer for terrestrialization**
-* Nov. 2022 - Present
-* **Co-first author**, in progress, in collaboration with The Chinese University of Hong Kong	
-* 	Led the assembly of three Sesarmidae genomes.
-* 	Conducted gene functional annotations, focusing on CAZymes, using public databases. 
-* 	Analyzed genomic collinearity, evaluated CAZymes families, and identified unique gene families and expansions/contractions. 
-* 	Combined metagenomics and metatranscriptomics to uncover crab lignocellulose degradation mechanisms and evolution.
-*  2. **Terrestrial Adaptation Evolution in Land Crabs: Exploring at the Genomic Level**
-* Sep. 2022 - Present
-* **First author**, Master thesis
-* 	Performed chromosome-genome assembly using ONT and Hi-C data. 
-* 	Extracted RNA from five tissues(Heart, Hepatopancreas, Testis, Muscles, Gills), self-constructed RNA libraries, and full-length cDNA ONT sequencing.
-* 	Gene functional annotation.
-* 	Analyzed genomic collinearity, evaluated CAZymes families, and identified unique gene families, expansions/contractions, and positive selection to understand its adaptive terrestrial evolution.
-*  3. **Uncovering Influenza-Like Virus Clades and New Genera in Invertebrates: Evolutionary Insights into Orthomyxoviridae across Metazoans**
-* Jun. 2022 - Jul. 2023
-* **Co-first author**, submitted to Current Biology (Cell Press) in collaboration with The Hong Kong Polytechnic University				 
-* 	Constructed the phylogenetic tree for the newly recognized viruses alongside known members of Orthomyxoviridae. 
-* 	Analyzed the ancestral states of the novel viruses and their host associations.
-*  4. [Transcriptome Analysis of Pathogen-Induced Physiological Responses in Shrimp](https://www.mdpi.com/2077-1312/11/2/389)
-* Feb. 2022 - Jan. 2023
-* **First author**, completed
-* 	Gathered nine RNA-Seq project datasets from the NCBI SRA and finally obtained 109 transcriptome expression profiles.
-* 	Data Quality Control, Differential Expression Analysis, and Enrichment Analysis (including Gene Ontology and Kyoto Encyclopedia of Genes Pathway Analysis)
-*  5. [Microscopic Algae, "Macroscopic" Energy](https://2021.igem.org/Team:CHINA-FAFU) 
-* Jun. 2018 - Nov. 2021
-* **Student Leaders & Advisors**, iGEM Project 
-* 	Constructed transgenic algal strains improve carbon dioxide fixation and lipid synthesis by overexpressing essential genes in the ascorbic acid metabolic pathway.
-* 	Managed mathematical modelling efforts, including:
-* * 	Creation of a Logistic growth model for microalgae based on growth trends.
-* * 	Optimization models using cost and time data to predict optimal cultivation conditions, cost-effectiveness, and profitability of a microalgae facility.
+**Visiting PhD Researcher, IATA-CSIC, Valencia, Spain** · June–November 2026<br>
+Six-month placement in the Bioinformatics and Computational Genomics Group, studying the coevolution of gut microbiome functional capacity and immune-related gene families across primates.
 
+**Sun Yat-sen University, China** · August 2021–June 2024<br>
+Master of Science in Ecology.
 
-PUBLICATION
-======
-  1. Wu Z, Chu KH*, Ma KY*. Transcriptome Analysis of Multiple Tissues in the Shrimp Penaeus vannamei Reveals the Typical Physiological Response to Three Pathogens[J]. Journal of Marine Science and Engineering. 2023; 11(2):389.
-  2. Veresoglou, S.D., Chen, J., Wu, Z. et al. (2023). No-tillage outperforms conventional tillage under arid conditions and following fertilization. Soil Ecol. Lett. 5, 137–141 (2023).
+**Fujian Agriculture and Forestry University, China** · September 2017–June 2021<br>
+Bachelor of Agriculture in Plant Science and Technology, *summa cum laude*.
 
-HONORS AND AWARDS
-======
-1.	Gold and Bronze Awards at the International Genetically Engineered Machine (iGEM) in 2021 and 2019, respectively.
-2.	Nominated for Best Sustainability (7/320 international student team) at iGEM in 2021
-3.	Second Prize Scholarship (8% students) in 2020
-4.	Advanced Individual in Social Work and Excellent Volunteer in Cangshan District
+## Research Experience
 
-CONFERENCE PRESENTATION
-======
-* 	Wu ZW, Chu KH, Ma KY. Transcriptome analysis of multiple tissues of Penaeus vannamei reveals the typical physiological response to the invasion of three pathogens, THE 16th SYMPOSIUM OF CRUSTACEAN SOCIETY, 12-13 Nov 2022, Heibei Province, China (oral presentation).
-* 	Wu ZW, Chu KH, Ma KY. Transcriptome analysis of multiple tissues of Penaeus vannamei reveals the typical physiological response to the invasion of three pathogens, Dialogue with fantastic creatures—SYSU&HKU paleontology theme workshop, 15-17 Oct 2022, Guangdong Province, China (oral presentation).
+**Comparative metagenomics of the wild western tarsier and primate gut microbiomes** · September 2025–present<br>
+First author; manuscript submitted to *Animal Microbiome*. Developed a shotgun metagenomic workflow integrating genome recovery, functional profiling, and phylogenetic comparative modeling to investigate diet and host evolutionary relationships.
 
-ADDITIONAL EXPERIENCE
-======
-1.	Undergraduate Ecological Comprehensive Experiment
-* Mar. 2023 - Jun. 2023
-* Laboratory Assistant
-2.	Undergraduate Biochemical Experiment
-* Oct. 2022 - Jan. 2023
-* Laboratory Assistant
-3.	English-Chinese translation of a sustainable development report
-* Oct. 2022 - Nov. 2022
-* United Nations Volunteers Translator
-4.	Undergraduate Ecological Comprehensive Experiment
-* Mar. 2022 - Jun. 2022
-* Laboratory Assistant
+**Evolutionary dynamics of anti-inflammatory genes and their association with the gut microbiota** · September 2024–present<br>
+PhD project combining comparative genomics, gut metagenomic functional profiling, and phylogenetic statistical modeling; includes visiting research at IATA-CSIC.
 
-SKILLS AND HOBBIE
-======									
-* Software: Proficient in R (preferred for analysis and plotting), strong command of Perl programming (primary tools), familiar with Python (supplementary tools), limited exposure to Java
-* Hobbies: Avid Reader & Passionate Cook & Food Enthusiast & Animal Lover
+**Genomic insights into terrestrialization in land crabs** · September 2022–June 2024<br>
+First author; master's thesis, manuscript in preparation.
 
-REFERENCES
-======
-**Ka Yan MA, Associate Professor**
-<address>
-  School of Ecology<br /> Sun Yat-Sen University<br /> makayana@gmail.com
-</address>
+**Influenza-like viruses and the evolution of Orthomyxoviridae across metazoans** · June 2022–July 2023<br>
+Co-first author; published in *Virus Evolution* (2025).
 
+**Pathogen-induced physiological responses in *Penaeus vannamei*** · February 2022–January 2023<br>
+First author; published in *Journal of Marine Science and Engineering* (2023).
 
+**Microscopic Algae, “Macroscopic” Energy — iGEM** · June 2018–November 2021<br>
+Student leader and advisor.
 
-  
+## Publications
+
+{% include publication-list.html %}
+
+## Honors and Awards
+
+- **National Scholarship for Postgraduates**, Sun Yat-sen University (2023).
+- **Gold Medal** (2021) and **Bronze Medal** (2019), International Genetically Engineered Machine (iGEM) Competition.
+- **Best Sustainability Special Prize nominee**, iGEM (2021; top 7 of 320 international teams).
+- **Second Prize Scholarship**, Fujian Agriculture and Forestry University (2020; top 8%).
+
+## Teaching and Professional Experience
+
+**Research Mentor, Embark Education (Youfang)** · October 2025–present<br>
+One-to-one bioinformatics and immunology research mentoring for high school students, including study design, manuscript preparation, and mock defenses for international science competitions.
+
+**Research Teaching Assistant, HIREP / iFUTURE** · September 2025–November 2026<br>
+Coordinating faculty lectures, delivering tutorials, and supporting university students with research proposals, academic writing, and final presentations.
+
+**Bioinformatics Demonstrator, The University of Melbourne** · March–June 2025<br>
+*Techniques in Microbiology* (MIIM30016).
+
+**Laboratory Assistant, Sun Yat-sen University** · March 2022–June 2023<br>
+Undergraduate Ecological Comprehensive Experiment, spring semesters of 2022 and 2023.
+
+**Laboratory Assistant, Sun Yat-sen University** · October 2022–January 2023<br>
+Undergraduate Biochemical Experiment.
+
+**Volunteer Translator, United Nations Volunteers** · October–November 2022<br>
+English–Chinese translation of a sustainable development report.
+
+## Conference Presentations
+
+- **The 16th Symposium of the Crustacean Society**, Hebei, China, November 12–13, 2022. Oral presentation on transcriptomic responses of *Penaeus vannamei* to three pathogens.
+- **Dialogue with Fantastic Creatures: SYSU–HKU Paleontology Workshop**, Guangdong, China, October 15–17, 2022. Oral presentation on the same research.
+
+## Technical Skills
+
+**Programming and computing:** R (statistical modeling, data visualization), Python, Perl, LaTeX.
+
+**Bioinformatics:** Metagenomics, Comparative genomics, RNA-seq/Transcriptomics, Phylogeography.
+
+**Languages:** Chinese (Native); English (Fluent, academic working proficiency); Spanish (Basic).

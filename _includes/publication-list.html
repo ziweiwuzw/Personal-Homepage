@@ -1,0 +1,27 @@
+{% include base_path %}
+<p><sup>+</sup> Equal contribution / co-first author; <sup>*</sup> corresponding author.</p>
+
+<h3>Peer-Reviewed Journal Articles</h3>
+{% assign published_papers = site.publications | where: "status", "published" | sort: "publication_year" | reverse %}
+<ol class="publication-list">
+  {% for paper in published_papers %}
+  <li>
+    <p>{{ paper.authors }} ({{ paper.publication_year }}).
+    <a href="{{ base_path }}{{ paper.url }}">{{ paper.title | markdownify | remove: '<p>' | remove: '</p>' | strip }}</a>
+    <em>{{ paper.venue }}</em>{% if paper.volume_pages %}, {{ paper.volume_pages }}{% endif %}.
+    <a href="{{ paper.doi }}">DOI</a></p>
+  </li>
+  {% endfor %}
+</ol>
+
+<h3>Submitted Manuscript</h3>
+{% assign submitted_papers = site.publications | where: "status", "submitted" | sort: "publication_year" | reverse %}
+<ul class="publication-list">
+  {% for paper in submitted_papers %}
+  <li>
+    <p>{{ paper.authors }} ({{ paper.publication_year }}).
+    <a href="{{ base_path }}{{ paper.url }}">{{ paper.title | markdownify | remove: '<p>' | remove: '</p>' | strip }}</a>
+    Submitted to <em>{{ paper.venue }}</em>.</p>
+  </li>
+  {% endfor %}
+</ul>
