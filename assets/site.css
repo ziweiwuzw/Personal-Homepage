@@ -76,7 +76,7 @@ figcaption,.caption{color:var(--muted);font-size:14px}
 .study:hover .art,.study:hover img{transform:scale(1.045)}
 .study:hover h3,.paper h3 a:hover{color:var(--green)}
 .study p,.authors{font-size:15.5px;color:var(--muted);line-height:1.55}
-.paper,.project,.timeline article,.story{display:grid;align-items:start;gap:30px}
+.paper,.timeline article,.story{display:grid;align-items:start;gap:30px}
 .paper{grid-template-columns:140px minmax(0,1fr);padding:25px 0}
 .lineup+.paper{padding-top:3px}
 .paper+.paper,.timeline article+article{border-top:1px solid var(--line)}
@@ -84,7 +84,7 @@ figcaption,.caption{color:var(--muted);font-size:14px}
 .thumb{aspect-ratio:1;width:100%;object-fit:cover;border-radius:8px;background:url(papers.png) 0 0/201% 201%}
 .soil{background-position:100% 100%}
 .project-image,.paper-image{display:block;cursor:zoom-in;overflow:hidden;border-radius:8px}
-.project figure figcaption{margin-top:9px;line-height:1.45}
+#phd figcaption{margin-top:9px;line-height:1.45;text-wrap:balance}
 .cover-tarsier img{object-position:50% 33%}
 .cover-masters,.paper-image.tree,.masters-study .project-image{background:#fff;border:1px solid var(--line)}
 .paper-image.tree img{object-fit:contain;padding:5px}
@@ -92,24 +92,24 @@ figcaption,.caption{color:var(--muted);font-size:14px}
 .cover-masters img:first-child{object-position:9% 50%}
 .cover-masters img:last-child{object-fit:contain;padding:5px}
 .study:hover .cover-masters img{transform:none}
-.masters{padding-block:40px}
-.masters h2{margin:7px 0 12px;font-size:27px}
-.masters>p:not(.journal){max-width:75ch;margin-bottom:6px}
-.masters-study{display:grid;grid-template-columns:22% minmax(0,1fr);gap:4%;align-items:center;padding:24px 0;scroll-margin:18px}
-.masters-study+.masters-study{border-top:1px solid var(--line)}
-.masters-study:last-child{padding-bottom:0}
-.masters-study h3{margin:4px 0 9px}
+.research-group{padding-block:40px}
+.research-group h2{margin:7px 0 12px;font-size:27px}
+.research-group>p:not(.journal){max-width:75ch;margin-bottom:6px}
+.research-study{display:grid;grid-template-columns:22% minmax(0,1fr);gap:4%;align-items:center;padding:24px 0;scroll-margin:18px}
+.research-study+.research-study{border-top:1px solid var(--line)}
+.research-study:last-child{padding-bottom:0}
+.research-study h3{margin:4px 0 9px}
 .masters-study .project-image img{display:block;width:100%;max-height:164px;object-fit:contain;padding:5px}
-.masters-study .go,.masters-study .caption{margin-top:10px}
-.masters-study .go{white-space:normal;width:fit-content}
+.research-study .go,.masters-study .caption{margin-top:10px}
+.research-study .go{white-space:normal;width:fit-content}
 #shrimp .project-image img{background:#000;padding:0}
 @media(max-width:690px){
- .masters-study{display:flex;flex-direction:column;align-items:start;gap:16px}
+ .research-study{display:flex;flex-direction:column;align-items:start;gap:16px}
  .masters-study .project-image{order:2;width:min(100%,320px);align-self:center}
  .masters-study .project-image img{max-height:202px}
 }
-#tarsier .project-image{max-width:288px;aspect-ratio:24/25}
-#tarsier .project-image img{height:100%;object-fit:cover;object-position:50% 64%}
+#tarsier .project-image{aspect-ratio:4/3}
+#tarsier .project-image img{height:100%;object-fit:cover;object-position:50% 35%}
 .paper-image{position:relative;background:var(--soft)}
 .paper-image img{width:100%;height:100%;display:block;object-fit:cover}
 .paper-image.primate img{object-position:50% 30%}
@@ -132,10 +132,8 @@ footer{margin-top:26px;border-top:1px solid var(--line);font-size:14px;color:var
 footer .wrap{padding:25px 0 35px}
 .lead{padding:42px 0 32px}
 .lead p{max-width:710px;margin-top:16px}
-.project{grid-template-columns:37% 1fr;gap:5%;padding:45px 0}
-.project p,.story p,.hobbies p{margin-top:14px}
-.project .go{margin-top:18px}
-.project h2,.hobbies h2,.story h2,.vita h2{font-size:27px}
+.story p,.hobbies p{margin-top:14px}
+.hobbies h2,.story h2,.vita h2{font-size:27px}
 .timeline article{grid-template-columns:23% 1fr;padding:26px 0}
 .timeline h4{color:var(--green);font:550 16px/1.5 var(--sans);margin:7px 0}
 .timeline p{font-size:16px;max-width:65ch}
@@ -181,7 +179,6 @@ footer .wrap{padding:25px 0 35px}
  .intro h1{font-size:29px}
  body{font-size:16px}.study h3{align-items:flex-start}
  .paper{grid-template-columns:112px 1fr;gap:20px}
- .project{grid-template-columns:34% 1fr}
 }
 @media(max-width:690px){
  .wrap{width:89%}.brand{font-size:20px}.brand img{width:24px}
@@ -195,8 +192,8 @@ footer .wrap{padding:25px 0 35px}
  .portrait figcaption{font-size:15px;text-align:left;margin:23px 0 0;padding-left:14px;border-left:2px solid var(--line)}
  .profiles{gap:10px 15px;margin-top:20px}.profiles a{font-size:13px;gap:5px}.brands,.academic{font-size:17px}
  .lineup{margin-bottom:19px}.lineup h2,h2{font-size:26px}.go{font-size:14px;gap:4px}
- .studies,.project,.timeline article,.story,.hobbies{grid-template-columns:1fr;gap:26px}
- #tarsier .project-image{max-width:240px;margin-inline:auto}
+ .studies,.timeline article,.story,.hobbies{grid-template-columns:1fr;gap:26px}
+ #phd .research-study>figure{order:2;max-width:280px;align-self:center}
  #tarsier figcaption{text-align:center}
  .study h3{font-size:21px;margin:13px 0 5px}.study p{font-size:16px}
  .band,.vita{padding:27px 0 34px}.paper{grid-template-columns:72px minmax(0,1fr);gap:14px;padding:20px 0}
@@ -206,7 +203,7 @@ footer .wrap{padding:25px 0 35px}
  .lead{padding:38px 0 29px}.lead h1{font-size:32px}
  .cvhead{align-items:flex-start;flex-direction:column}.timeline article{gap:7px}
  .story{grid-template-columns:minmax(0,1fr);gap:0}.gallery{margin-top:22px;gap:9px;max-width:460px;width:100%;justify-self:center}
- .project h2,.hobbies h2,.story h2,.vita h2{font-size:27px}
+ .hobbies h2,.story h2,.vita h2{font-size:27px}
  footer{margin-top:10px;font-size:13px}
 }
 @media(max-width:480px){
@@ -221,8 +218,8 @@ footer .wrap{padding:25px 0 35px}
 .intro .mentors{color:var(--muted);font-size:15px}
 .study .journal{display:block;margin-top:17px;line-height:1.45}
 .study h3{margin-top:5px}
-.project .journal{margin:0 0 7px}
-.project figure{width:100%}
+#phd .research-study>figure{width:100%}
+#phd .research-study p+p{margin-top:10px}
 .research-figure{display:block;width:100%;height:auto}
 .paper.text-only{display:block;max-width:850px;padding:0}
 .related{margin-top:12px;width:fit-content}
