@@ -298,15 +298,13 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
 @media(min-width:691px){
  #norway{grid-column:span 3}
 }
-#europe .place-media{height:min(22cqw,220px)}
+/* Keep both 3:4 portraits uncropped in the four-column album. */
+#europe .place-media{height:31.3333cqw}
 .portraits .place-media{grid-template-columns:minmax(0,1fr) 43%;gap:2.5%}
-#norway .place-media,#krakow .place-media{height:31.33cqw}
 #krakow img{object-position:50% 12%}
 .places .clip video:fullscreen{object-fit:contain}
-#venice a{position:relative;overflow:hidden;border-radius:9px}
-#venice img{position:absolute;left:0;top:0;width:182%;height:auto;max-width:none}
 @media(max-width:690px){
- #europe .place-media{height:min(48cqw,200px)}
+ #europe .place-media{height:64.6667cqw}
  #europe .portraits .place-media{height:min(50cqw,210px)}
  #norway .place-media,#krakow .place-media{height:60cqw}
 }
