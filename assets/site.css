@@ -244,7 +244,7 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
 
 .paper-figure{margin-top:20px}.paper-figure figcaption{margin-top:7px}
 .story.short-note{display:block}.short-note>div{max-width:720px}
-#graduation .gallery{width:min(100%,490px)}
+#graduation .gallery{width:min(100%,330px)}
 
 /* Keep the horizontal clip and portrait photo aligned at the same compact height. */
 .landscape-video .gallery video{aspect-ratio:16/9}
