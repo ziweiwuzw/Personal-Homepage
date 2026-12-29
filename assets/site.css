@@ -95,18 +95,18 @@ figcaption,.caption{color:var(--muted);font-size:14px}
 .masters{padding-block:40px}
 .masters h2{margin:7px 0 12px;font-size:27px}
 .masters>p:not(.journal){max-width:75ch;margin-bottom:6px}
-.masters-study{display:grid;grid-template-columns:22% minmax(0,1fr);gap:4%;align-items:center;padding:24px 0;scroll-margin:18px}
+.masters-study{display:grid;grid-template-columns:min(22%,164px) minmax(0,1fr);gap:clamp(22px,3vw,32px);align-items:center;padding:22px 0;scroll-margin:18px}
 .masters-study+.masters-study{border-top:1px solid var(--line)}
 .masters-study:last-child{padding-bottom:0}
 .masters-study h3{margin:4px 0 9px}
-.masters-study .project-image img{display:block;width:100%;max-height:164px;object-fit:contain;padding:5px}
+.masters-study .project-image img{display:block;width:100%;max-height:128px;object-fit:contain;padding:4px}
 .masters-study .go,.masters-study .caption{margin-top:10px}
 .masters-study .go{white-space:normal;width:fit-content}
 #shrimp .project-image img{background:#000;padding:0}
 @media(max-width:690px){
  .masters-study{display:flex;flex-direction:column;align-items:start;gap:16px}
- .masters-study .project-image{order:2;width:min(100%,320px);align-self:center}
- .masters-study .project-image img{max-height:202px}
+ .masters-study .project-image{order:2;width:min(100%,206px);align-self:center}
+ .masters-study .project-image img{max-height:144px}
 }
 #tarsier .project-image{max-width:288px;aspect-ratio:24/25}
 #tarsier .project-image img{height:100%;object-fit:cover;object-position:50% 64%}
