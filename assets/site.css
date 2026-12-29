@@ -295,19 +295,20 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
 .gallery.photo-pair{grid-template-columns:repeat(2,minmax(0,1fr));width:min(100%,466px);justify-self:center}
 .gallery.photo-pair img{position:static;height:auto}
 .places .portraits{grid-column:span 2}
-.places .landscapes{grid-column:1/-1}
+@media(min-width:691px){
+ #norway{grid-column:span 3}
+}
 #europe .place-media{height:min(22cqw,220px)}
 .portraits .place-media{grid-template-columns:minmax(0,1fr) 43%;gap:2.5%}
-.landscapes .place-media{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.3%}
-#europe .landscapes .place-media{height:min(22cqw,220px)}
+#norway .place-media,#krakow .place-media{height:31.33cqw}
+#krakow img{object-position:50% 12%}
 .places .clip video:fullscreen{object-fit:contain}
 #venice a{position:relative;overflow:hidden;border-radius:9px}
 #venice img{position:absolute;left:0;top:0;width:182%;height:auto;max-width:none}
 @media(max-width:690px){
  #europe .place-media{height:min(48cqw,200px)}
  #europe .portraits .place-media{height:min(50cqw,210px)}
- .landscapes .place-media{gap:2.5%}
- #europe .landscapes .place-media{height:min(36cqw,180px)}
+ #norway .place-media,#krakow .place-media{height:60cqw}
 }
 #igem .photo-pair{max-width:352px;gap:12px}
 
