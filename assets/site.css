@@ -95,18 +95,18 @@ figcaption,.caption{color:var(--muted);font-size:14px}
 .masters{padding-block:40px}
 .masters h2{margin:7px 0 12px;font-size:27px}
 .masters>p:not(.journal){max-width:75ch;margin-bottom:6px}
-.masters-study{display:grid;grid-template-columns:min(22%,164px) minmax(0,1fr);gap:clamp(22px,3vw,32px);align-items:center;padding:22px 0;scroll-margin:18px}
+.masters-study{display:grid;grid-template-columns:22% minmax(0,1fr);gap:4%;align-items:center;padding:24px 0;scroll-margin:18px}
 .masters-study+.masters-study{border-top:1px solid var(--line)}
 .masters-study:last-child{padding-bottom:0}
 .masters-study h3{margin:4px 0 9px}
-.masters-study .project-image img{display:block;width:100%;max-height:128px;object-fit:contain;padding:4px}
+.masters-study .project-image img{display:block;width:100%;max-height:164px;object-fit:contain;padding:5px}
 .masters-study .go,.masters-study .caption{margin-top:10px}
 .masters-study .go{white-space:normal;width:fit-content}
 #shrimp .project-image img{background:#000;padding:0}
 @media(max-width:690px){
  .masters-study{display:flex;flex-direction:column;align-items:start;gap:16px}
- .masters-study .project-image{order:2;width:min(100%,206px);align-self:center}
- .masters-study .project-image img{max-height:144px}
+ .masters-study .project-image{order:2;width:min(100%,320px);align-self:center}
+ .masters-study .project-image img{max-height:202px}
 }
 #tarsier .project-image{max-width:288px;aspect-ratio:24/25}
 #tarsier .project-image img{height:100%;object-fit:cover;object-position:50% 64%}
@@ -246,19 +246,19 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
 .story.short-note{display:block}.short-note>div{max-width:720px}
 #graduation .gallery{width:min(100%,490px)}
 
-/* Keep the horizontal clip in its original proportions next to the portrait. */
+/* Keep the horizontal clip and portrait photo aligned at the same compact height. */
 .landscape-video .gallery video{aspect-ratio:16/9}
 @media(min-width:691px){
- .landscape-video{grid-template-columns:minmax(0,1fr) 40%;grid-template-rows:auto auto;gap:22px 7%;align-content:center}
- .landscape-video .gallery{display:contents}
- .landscape-video .gallery>a{grid-area:1/2/3/3;align-self:stretch}
- .landscape-video .gallery img{object-position:center 53%}
- .landscape-video .clip{grid-area:2/1;align-self:start}
- .landscape-video>div:first-child{align-self:end}
+ .landscape-video{grid-template-columns:minmax(0,1fr) min(54%,520px);gap:5%;align-items:center}
+ .landscape-video .gallery{display:grid;grid-template-columns:1fr 2.35fr;gap:12px;height:210px}
+ .landscape-video .gallery>a,.landscape-video .gallery .clip{display:block;min-width:0;min-height:0;height:100%}
+ .landscape-video .gallery img{position:static;width:100%;height:100%;object-fit:cover;object-position:center 53%}
+ .landscape-video .gallery video{width:100%;height:100%;aspect-ratio:auto;object-fit:cover}
 }
 @media(max-width:690px){
  .landscape-video .gallery{grid-template-columns:minmax(0,1fr);gap:12px}
- .landscape-video .gallery img{position:static;height:auto}
+ .landscape-video .gallery img{position:static;height:auto;max-height:220px;object-fit:cover;object-position:center 53%}
+ .landscape-video .gallery video{max-height:220px;object-fit:cover}
 }
 
 /* A location caption belongs to the whole group, including paired media. */
@@ -266,7 +266,7 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
 .album>p{max-width:75ch;margin:14px 0 26px;text-wrap:pretty}
 .places{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 2%;container-type:inline-size}
 .places .pair{grid-column:span 3}
-.place-media{display:grid;height:29cqw;grid-template-rows:minmax(0,1fr)}
+.place-media{display:grid;height:min(22cqw,220px);grid-template-rows:minmax(0,1fr)}
 .pair .place-media{grid-template-columns:minmax(0,1fr) 29%;gap:1.4%}
 .place-media a,.place-media .clip{display:block;min-width:0;min-height:0}
 .place-media a{cursor:zoom-in}
@@ -274,18 +274,18 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
 .place-media video{background:#121716}
 .place-media img[src$="gold-coast.jpg"]{object-position:50% 70%}
 @media(min-width:691px){
- #australia figure:nth-child(n+3) .place-media{height:34cqw}
+ #australia figure:nth-child(n+3) .place-media{height:min(22cqw,220px)}
 }
 .places figcaption{display:flex;align-items:center;gap:5px;margin-top:9px;line-height:1.4}
 @media(max-width:690px){
  .album h2{font-size:27px}
  .places{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 3%}
  .places .pair{grid-column:1/-1}
- .place-media{height:65cqw}
- .pair .place-media{height:39cqw;gap:2%}
+ .place-media{height:min(48cqw,200px)}
+ .pair .place-media{height:min(42cqw,190px);gap:2%}
  .places figcaption{font-size:13px;gap:3px;margin-top:7px}
  .places .play{padding:8px}
- #australia .pair:last-child .place-media{height:47cqw}
+ #australia .pair:last-child .place-media{height:min(45cqw,200px)}
 }
 @media(max-width:360px){
  .places figcaption{font-size:12px;letter-spacing:-.015em}
@@ -296,18 +296,18 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
 .gallery.photo-pair img{position:static;height:auto}
 .places .portraits{grid-column:span 2}
 .places .landscapes{grid-column:1/-1}
-#europe .place-media{height:35cqw}
+#europe .place-media{height:min(22cqw,220px)}
 .portraits .place-media{grid-template-columns:minmax(0,1fr) 43%;gap:2.5%}
 .landscapes .place-media{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.3%}
-#europe .landscapes .place-media{height:30cqw}
+#europe .landscapes .place-media{height:min(22cqw,220px)}
 .places .clip video:fullscreen{object-fit:contain}
 #venice a{position:relative;overflow:hidden;border-radius:9px}
 #venice img{position:absolute;left:0;top:0;width:182%;height:auto;max-width:none}
 @media(max-width:690px){
- #europe .place-media{height:72cqw}
- #europe .portraits .place-media{height:77cqw}
+ #europe .place-media{height:min(48cqw,200px)}
+ #europe .portraits .place-media{height:min(50cqw,210px)}
  .landscapes .place-media{gap:2.5%}
- #europe .landscapes .place-media{height:32cqw}
+ #europe .landscapes .place-media{height:min(36cqw,180px)}
 }
 #igem .photo-pair{max-width:352px;gap:12px}
 
